@@ -43,7 +43,6 @@ const Explore = () => {
         const data = await getBooks(query || "harry potter");
 
         setBooks(data.docs || []);
-        console.log(data.docs);
       } catch (err) {
         setError("Kitoblarni yuklashda xatolik yuz berdi.");
       } finally {
